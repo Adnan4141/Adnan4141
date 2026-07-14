@@ -1,8 +1,3 @@
-<!-- ===================== BANNER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:0EA5E9&height=220&section=header&text=Md%20Mokaddess%20Hossain%20Adnan&fontSize=34&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20Web%20Developer%20%7C%20MERN%20%26%20Next.js&descAlignY=55&descSize=16" alt="Md Mokaddess Hossain Adnan" width="100%">
-</p>
-
 <h1 align="center">Hi, I'm Md Mokaddess Hossain Adnan 👋</h1>
 
 <h3 align="center">
@@ -187,15 +182,6 @@ Full-stack enterprise platform with **sprint planning**, **task tracking**, and 
   <img src="https://streak-stats.demolab.com?user=Adnan4141&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-### 🟩 Contribution Graph (Public + Private)
-
-> Same style as your GitHub profile heatmap. Private commits appear here when
-> **Contribution settings → Private contributions** is enabled on your profile.
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/39d353/Adnan4141" alt="Adnan4141 GitHub contribution chart" width="100%" />
-</p>
-
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adnan4141&theme=tokyo-night&hide_border=true&area=true&custom_title=Adnan%20Hossain%20Contribution%20Activity" alt="Contribution Activity Graph" />
 </p>
@@ -223,8 +209,4 @@ Full-stack enterprise platform with **sprint planning**, **task tracking**, and 
 
 <p align="center">
   ⭐ If you like my work, feel free to star my repositories and <a href="https://www.linkedin.com/in/adnan-hossain-445011361">connect with me</a>.
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:0EA5E9&height=120&section=footer" alt="footer" width="100%" />
 </p>
