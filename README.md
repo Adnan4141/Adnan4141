@@ -177,21 +177,27 @@ Full-stack enterprise platform with **sprint planning**, **task tracking**, and 
 
 ## 📊 GitHub Analytics
 
+<!-- Uses a working stats mirror — the main vercel.app host often returns 503 -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adnan4141&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adnan4141&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Adnan4141&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="165" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Adnan4141&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Adnan4141&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+### 🟩 Contribution Graph (Public + Private)
+
+> Same style as your GitHub profile heatmap. Private commits appear here when
+> **Contribution settings → Private contributions** is enabled on your profile.
+
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adnan4141&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/39d353/Adnan4141" alt="Adnan4141 GitHub contribution chart" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Adnan4141&theme=tokyonight&no-frame=true&column=6&margin-w=12&margin-h=12" alt="GitHub Trophies" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adnan4141&theme=tokyo-night&hide_border=true&area=true&custom_title=Adnan%20Hossain%20Contribution%20Activity" alt="Contribution Activity Graph" />
 </p>
 
 ---
