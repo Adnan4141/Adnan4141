@@ -1,186 +1,224 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="YOUR_BANNER_IMAGE_URL" alt="Md Mokaddess Hossain Adnan Banner" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:0EA5E9&height=220&section=header&text=Md%20Mokaddess%20Hossain%20Adnan&fontSize=34&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20Web%20Developer%20%7C%20MERN%20%26%20Next.js&descAlignY=55&descSize=16" alt="Md Mokaddess Hossain Adnan" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Md Mokaddess Hossain Adnan 👋</h1>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=3A8DF7&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;Next.js+Developer;Building+Scalable+Web+Applications;Open+Source+Enthusiast" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Full+Stack+Web+Developer;MERN+%26+Next.js+Specialist;Building+Scalable+SaaS+%26+LMS+Platforms;Competitive+Programmer+%7C+Problem+Solver" alt="Typing SVG" />
 </h3>
 
----
-
-# 👨‍💻 About Me
-
-I'm a **Full Stack Web Developer** passionate about building scalable, production-ready web applications and SaaS platforms.
-
-I specialize in modern JavaScript technologies including **Next.js**, **React**, **Node.js**, **Express**, **PostgreSQL**, **MongoDB**, and **TypeScript**.
-
-Currently, I'm developing **SpondonEdu**, a scalable Learning Management System (LMS) focused on education management, online examinations, role-based access control, and enterprise-level features.
-
-- 🚀 Full Stack Developer (MERN + Next.js)
-- 💻 Passionate about scalable software architecture
-- ⚡ Love building clean, maintainable and production-ready applications
-- 🌱 Currently exploring AI integrations, LangChain, Redis & Docker
-- 🎯 Interested in SaaS, ERP, LMS & Enterprise Applications
-
----
-
-# 🚀 Tech Stack
-
-## 🎨 Frontend
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,tailwind,redux,vite,bootstrap" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Role-Full%20Stack%20Developer-1E3A5F?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Role" />
+  <img src="https://img.shields.io/badge/Focus-SaaS%20%7C%20LMS%20%7C%20Enterprise-0F172A?style=for-the-badge" alt="Focus" />
 </p>
-
-## ⚙️ Backend
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" />
-</p>
-
-## 🗄️ Database
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma" />
-</p>
-
-## ☁️ Cloud & Deployment
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=vercel,aws,docker,nginx,firebase" />
-</p>
-
-## 🛠 Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux" />
-</p>
-
-## 🤖 Currently Learning
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,docker,aws" />
-</p>
-
----
-
-# 🚀 Current Project
-
-## 📚 SpondonEdu LMS
-
-A modern Learning Management System built with Next.js and Node.js.
-
-### Features
-
-- Student Management
-- Teacher Management
-- Course & Batch Management
-- Online Exams
-- OMR Examination
-- Attendance System
-- Role Based Access Control
-- Payment & Billing
-- Analytics Dashboard
-- Notification System
-
-🌐 **Live:** https://spondonedu.com
-
----
-
-# 🌎 Portfolio
-
-### 🌐 Portfolio Website
-
-https://mhadnan.com
-
----
-
-# 📊 GitHub Statistics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=adnanh4141&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adnanh4141&layout=compact&theme=tokyonight&hide_border=true"/>
+  <a href="https://mhadnan.com"><img src="https://img.shields.io/badge/Portfolio-mhadnan.com-38BDF8?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/Adnan4141"><img src="https://img.shields.io/badge/GitHub-Adnan4141-181717?style=flat-square&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/adnan-hossain-445011361"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:adnanh4141@gmail.com"><img src="https://img.shields.io/badge/Email-adnanh4141%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://codeforces.com"><img src="https://img.shields.io/badge/Codeforces-Competitive%20Programming-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+## 👨‍💻 About Me
+
+I'm a **Full Stack Web Developer** based in Dhaka, Bangladesh, focused on building scalable, production-ready web applications, SaaS products, and education platforms.
+
+I specialize in the **MERN stack** and modern TypeScript tooling — **Next.js**, **React**, **Node.js**, **Express**, **PostgreSQL**, **MongoDB**, and **Prisma** — with real-time systems, role-based access control, and clean architecture.
+
+Currently working as a **Full Stack Developer at CodeZyne**, shipping scalable web apps and REST APIs. Previously interned at **Classico Digital** and deliver client work on **Fiverr**.
+
+- 🔭 Building enterprise LMS & project management platforms
+- 🧩 Strong in TypeScript, PostgreSQL, Prisma, and real-time apps (Socket.IO)
+- ⚡ Competitive programmer — practicing algorithms & data structures in C++
+- 🌱 Exploring AI integrations, Redis, Docker, and cloud deployment
+- 🎯 Interested in SaaS, ERP, LMS, and enterprise software
+
+---
+
+## 💼 Experience
+
+<table>
+  <tr>
+    <td width="28%"><b>Full Stack Developer</b></td>
+    <td width="22%"><b>CodeZyne</b></td>
+    <td width="50%"><i>February 2026 – Present</i></td>
+  </tr>
+  <tr>
+    <td colspan="3">
+      Developing scalable web applications and REST APIs. Building frontend features and backend services for production systems.
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend Developer (Intern)</b></td>
+    <td><b>Classico Digital</b> · Remote</td>
+    <td><i>September 2025 – December 2025</i></td>
+  </tr>
+  <tr>
+    <td colspan="3">
+      Built responsive UIs with React.js and Next.js. Integrated APIs and improved user experience across client-facing products.
+    </td>
+  </tr>
+  <tr>
+    <td><b>Full Stack Web Developer</b></td>
+    <td><b>Fiverr</b> · Freelance</td>
+    <td><i>2024 – Present</i></td>
+  </tr>
+  <tr>
+    <td colspan="3">
+      Delivered full-stack solutions for global clients — from UI polish to backend APIs, auth, and deployment.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎓 Education
+
+**B.Sc. in Computer Science and Engineering** · 2021–2025  
+International Islamic University Chittagong (IIUC), Chattogram, Bangladesh  
+CGPA: **3.17**
+
+**Relevant Coursework:** Data Structures & Algorithms · Operating Systems · OOP · Database Management Systems · Software Engineering
+
+---
+
+## 🚀 Featured Projects
+
+### 📚 [SpondonEdu LMS Platform](https://spondonedu.com)
+
+EdTech platform for **online exams**, **offline OMR assessment**, and academic management.
+
+| | |
+|---|---|
+| **Stack** | Next.js · TypeScript · PostgreSQL · Prisma · Redux Toolkit · Tailwind CSS |
+| **Highlights** | Question banks · automated grading · OMR scan processing · PDF generation · analytics dashboards · role-based access |
+| **Live** | [spondonedu.com](https://spondonedu.com) |
+
+<br />
+
+### 🏢 Enterprise Project Management System
+
+Full-stack enterprise platform with **sprint planning**, **task tracking**, and **role-based access control**.
+
+| | |
+|---|---|
+| **Stack** | Next.js 15 · React 18 · TypeScript · Tailwind · Redux Toolkit · RTK Query · Node.js · Express · PostgreSQL · Prisma |
+| **Highlights** | Real-time collaboration (Socket.IO) · JWT & OAuth · Admin / Manager / Member RBAC · Cloudinary media · React Hook Form + Zod · Radix UI |
+| **More** | [View on portfolio](https://mhadnan.com/projects) |
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python,html,css,bash" alt="Languages" />
+</p>
+
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,next,redux,tailwind,bootstrap,vite,threejs" alt="Frontend" />
+</p>
+
+### Backend & Realtime
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,socketio,graphql" alt="Backend" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,supabase,redis" alt="Databases" />
+</p>
+
+### Cloud, DevOps & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,nginx,vercel,netlify,git,github,linux,postman,figma,vscode" alt="Tools" />
+</p>
+
+<details>
+<summary><b>Also working with</b></summary>
+<br />
+
+`Zustand` · `Framer Motion` · `React Hook Form` · `Zod` · `Radix UI` · `Cloudinary` · `REST APIs` · `JWT` · `OAuth`
+
+</details>
+
+---
+
+## 📜 Certifications
+
+| Certification | Issuer | Year |
+|---|---|---|
+| Programming Hero Web Development Course | Programming Hero | 2024 |
+| JavaScript Algorithms and Data Structures | freeCodeCamp | 2023 |
+| Competitive Programming Certification | FAANG | 2022 |
+
+---
+
+## 🌐 Portfolio & Presence
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=adnanh4141&theme=tokyonight&hide_border=true"/>
+  <a href="https://mhadnan.com">
+    <img src="https://img.shields.io/badge/🌐%20Portfolio-mhadnan.com-0EA5E9?style=for-the-badge" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://spondonedu.com">
+    <img src="https://img.shields.io/badge/📚%20SpondonEdu-Live%20Product-1E3A5F?style=for-the-badge" alt="SpondonEdu" />
+  </a>
 </p>
 
 ---
 
-# 📈 Contribution Graph
+## 📊 GitHub Analytics
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adnanh4141&theme=tokyo-night&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adnan4141&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adnan4141&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
-
----
-
-# 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=adnanh4141&theme=tokyonight&no-frame=true&column=4"/>
+  <img src="https://streak-stats.demolab.com?user=Adnan4141&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
----
-
-# 🧩 Repository Summary
 
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adnanh4141&theme=tokyonight"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adnan4141&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Adnan4141&theme=tokyonight&no-frame=true&column=6&margin-w=12&margin-h=12" alt="GitHub Trophies" />
 </p>
 
 ---
 
-# 🌐 Connect With Me
+## 🤝 Connect With Me
 
-<p align="left">
+<p align="center">
+  <a href="https://mhadnan.com"><img src="https://img.shields.io/badge/Portfolio-mhadnan.com-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/Adnan4141"><img src="https://img.shields.io/badge/GitHub-Adnan4141-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/adnan-hossain-445011361"><img src="https://img.shields.io/badge/LinkedIn-Adnan%20Hossain-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:adnanh4141@gmail.com"><img src="https://img.shields.io/badge/Gmail-adnanh4141-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<a href="https://mhadnan.com">
-<img src="https://skillicons.dev/icons?i=htmx"/>
-</a>
-
-<a href="https://github.com/adnanh4141">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:adnanh4141@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
+<p align="center">
+  <b>English</b> — Professional Proficiency &nbsp;·&nbsp; <b>Bengali</b> — Native
 </p>
 
 ---
 
-# 💡 Favorite Technologies
+<blockquote align="center">
+  <i>"Code should not only work — it should be scalable, maintainable, and built for the future."</i>
+</blockquote>
 
-- Next.js
-- React.js
-- Node.js
-- Express.js
-- PostgreSQL
-- MongoDB
-- Prisma ORM
-- TypeScript
-- Tailwind CSS
-- Redux Toolkit
-- Redis
-- Docker
+<p align="center">
+  ⭐ If you like my work, feel free to star my repositories and <a href="https://www.linkedin.com/in/adnan-hossain-445011361">connect with me</a>.
+</p>
 
----
-
-> *"Code should not only work—it should be scalable, maintainable, and built for the future."*
-
-⭐ If you like my work, feel free to star my repositories and connect with me!
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:0EA5E9&height=120&section=footer" alt="footer" width="100%" />
+</p>
