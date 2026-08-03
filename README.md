@@ -77,7 +77,7 @@ Currently working as a **Full Stack Developer at CodeZyne**, shipping scalable w
 
 **B.Sc. in Computer Science and Engineering** · 2021–2025  
 International Islamic University Chittagong (IIUC), Chattogram, Bangladesh  
-CGPA: **3.17**
+
 
 **Relevant Coursework:** Data Structures & Algorithms · Operating Systems · OOP · Database Management Systems · Software Engineering
 
